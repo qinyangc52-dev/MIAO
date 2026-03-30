@@ -1,0 +1,27 @@
+server:
+  port: 8080 # 后端运行端口
+
+spring:
+  application:
+    name: miao-silver-backend
+
+  # 数据库配置
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    # 数据库名为 miao_silver_db，如果还没创建，稍后要创建
+    url: jdbc:mysql://localhost:3306/miao_silver_db?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai
+    username: root
+    password: 123456  # 【重要】请将这里改为你电脑上 MySQL 的真实密码！
+
+  # Redis 配置
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      database: 0
+
+# MyBatis Plus 配置
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl # 开启控制台打印 SQL，方便调试

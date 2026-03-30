@@ -1,0 +1,15 @@
+﻿# IDE
+.idea/
+.vscode/
+
+# Frontend
+miao-silver-frontend/node_modules/
+
+# Backend
+miao-silver-backend/target/
+
+# Uploads
+uploads/
+
+# Logs
+*.log
